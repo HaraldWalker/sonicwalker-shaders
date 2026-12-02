@@ -6,7 +6,7 @@ title: Social Popups
 ## Social Popups
 
 <video controls preload="none" poster="https://raw.githubusercontent.com/HaraldWalker/sonicwalker-shaders/main/shaders/generators/social-popups/social-popups.png" style="width:100%;border-radius:8px;">
-  <source src="" type="video/mp4">
+  <source src="https://github.com/user-attachments/assets/3bdfb3fb-174a-4791-86fb-b85eec1e4783" type="video/mp4">
 </video>
 
 Social media notification bubbles with heart, thumbs up and smiley icons that pop in with an overshoot, drift upward, blur and fade out at three depth layers. The background is transparent so the bubbles can be overlaid on other layers.
