@@ -121,6 +121,11 @@ title: Shaders
     <h3>Social Popups</h3>
     <p>Notification bubbles with heart, thumbs up and smiley icons that pop in, drift and fade</p>
   </a>
+  <a href="{{ site.baseurl }}/shaders/radial-hud" class="shader-card">
+    <img src="https://raw.githubusercontent.com/HaraldWalker/sonicwalker-shaders/main/shaders/generators/radial-hud/radial-hud.png" alt="Radial HUD" loading="lazy">
+    <h3>Radial HUD</h3>
+    <p>Sci-fi radial HUD with rotating rings, glyph streams, warp streaks and radial bursts</p>
+  </a>
 </div>
 
 <style>
