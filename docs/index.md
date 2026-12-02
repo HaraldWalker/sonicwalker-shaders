@@ -116,6 +116,11 @@ title: Shaders
     <h3>Hyperspeed</h3>
     <p>Warp-speed streaks fanning out from a luminous central seam with drifting voids</p>
   </a>
+  <a href="{{ site.baseurl }}/shaders/social-popups" class="shader-card">
+    <img src="https://raw.githubusercontent.com/HaraldWalker/sonicwalker-shaders/main/shaders/generators/social-popups/social-popups.png" alt="Social Popups" loading="lazy">
+    <h3>Social Popups</h3>
+    <p>Notification bubbles with heart, thumbs up and smiley icons that pop in, drift and fade</p>
+  </a>
 </div>
 
 <style>
