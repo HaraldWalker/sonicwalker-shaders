@@ -6,7 +6,7 @@ title: Radial HUD
 ## Radial HUD
 
 <video controls preload="none" poster="https://raw.githubusercontent.com/HaraldWalker/sonicwalker-shaders/main/shaders/generators/radial-hud/radial-hud.png" style="width:100%;border-radius:8px;">
-  <source src="" type="video/mp4">
+  <source src="https://github.com/user-attachments/assets/07cb719a-f16e-4a10-a298-1a1ff9aafbdf" type="video/mp4">
 </video>
 
 A sci-fi heads-up display rotating in polar space: dotted and solid rings, arc sectors with hatch bars and tick scales, dot-matrix glyph streams, converging fan beams, warp-speed star streaks and hot radial bursts around a dark core. Elements re-roll on timed epochs with a glitch punch and slow rotation.
