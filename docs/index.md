@@ -126,6 +126,11 @@ title: Shaders
     <h3>Radial HUD</h3>
     <p>Sci-fi radial HUD with rotating rings, glyph streams, warp streaks and radial bursts</p>
   </a>
+  <a href="{{ site.baseurl }}/shaders/tube-flight-round" class="shader-card">
+    <img src="https://raw.githubusercontent.com/HaraldWalker/sonicwalker-shaders/main/shaders/generators/tube-flight-round/tube-flight-round.png" alt="Tube Flight Round" loading="lazy">
+    <h3>Tube Flight Round</h3>
+    <p>First-person flight through floating round tubes with light streaks and a swaying camera</p>
+  </a>
 </div>
 
 <style>
