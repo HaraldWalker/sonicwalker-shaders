@@ -131,6 +131,11 @@ title: Shaders
     <h3>Tube Flight Round</h3>
     <p>First-person flight through floating round tubes with light streaks and a swaying camera</p>
   </a>
+  <a href="{{ site.baseurl }}/shaders/lightning-flashes-rings" class="shader-card">
+    <img src="https://raw.githubusercontent.com/HaraldWalker/sonicwalker-shaders/main/shaders/generators/lightning-flashes-rings/lightning-flashes-rings.png" alt="Lightning Flashes Rings" loading="lazy">
+    <h3>Lightning Flashes Rings</h3>
+    <p>Lightning bolts filled with expanding concentric rings in shifting hues</p>
+  </a>
 </div>
 
 <style>
