@@ -6,7 +6,7 @@ title: Lightning Flashes Rings
 ## Lightning Flashes Rings
 
 <video controls preload="none" poster="https://raw.githubusercontent.com/HaraldWalker/sonicwalker-shaders/main/shaders/generators/lightning-flashes-rings/lightning-flashes-rings.png" style="width:100%;border-radius:8px;">
-  <source src="" type="video/mp4">
+  <source src="https://github.com/user-attachments/assets/68b7b854-d36e-4dd0-b7ec-832cba021295" type="video/mp4">
 </video>
 
 Multiple lightning bolt shapes filled with expanding concentric rings that pulse outward from the center. Each bolt drifts at its own pace and carries its own hue, creating a hypnotic radial flash pattern. In VS2, map audio or MIDI to the parameters to make it reactive.
